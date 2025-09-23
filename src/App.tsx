@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import Features from './components/Features';
 import FAQ from './components/FAQ';
 import Newsletter from './components/Newsletter';
+import BlogSection from './components/BlogSection';
 import Footer from './components/Footer';
 
 function App() {
@@ -13,6 +14,7 @@ function App() {
       <Hero />
       <Features />
       <FAQ />
+      <BlogSection />
       <Newsletter />
       <Footer />
     </div>
