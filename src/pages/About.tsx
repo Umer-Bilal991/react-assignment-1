@@ -1,5 +1,5 @@
 import React from 'react';
-import { Award, Users, Home, Target } from 'lucide-react';
+import { Award, Home, Target } from 'lucide-react';
 
 const About: React.FC = () => {
   const stats = [

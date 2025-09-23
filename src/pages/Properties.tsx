@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Search, Filter, Home, MapPin, Bed, Bath, Square } from 'lucide-react';
+import { MapPin, Bed, Bath, Square } from 'lucide-react';
 
 interface Property {
   id: number;
